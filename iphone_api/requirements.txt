@@ -1,0 +1,14 @@
+fastapi[standard]
+uvicorn[standard]
+pydantic
+scikit-learn
+xgboost
+pandas
+numpy
+openpyxl
+python-multipart
+pillow
+opencv-python-headless
+google-genai
+rapidocr-onnxruntime
+pymysql
